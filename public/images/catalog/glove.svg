@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#183329"/>
+      <stop offset="68%" stop-color="#07120e"/>
+      <stop offset="100%" stop-color="#040a08"/>
+    </radialGradient>
+    <radialGradient id="spot" cx="50%" cy="36%" r="48%">
+      <stop offset="0%" stop-color="#c9a25c" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#c9a25c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="surface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#146f50"/>
+      <stop offset="100%" stop-color="#093828"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurSoft"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="320" cy="175" r="240" fill="url(#spot)"/>
+  <!-- Moody lounge bokeh -->
+  <g opacity="0.22" filter="url(#blurSoft)">
+    <circle cx="110" cy="95" r="26" fill="#e5b869"/>
+    <circle cx="530" cy="115" r="34" fill="#d9a653"/>
+    <circle cx="465" cy="70" r="18" fill="#ffe1a3"/>
+  </g>
+  <rect x="0" y="0" width="640" height="480" fill="url(#surface)" opacity="0.92"/>
+       <rect x="0" y="0" width="640" height="480" fill="url(#spot)"/>
+       <path d="M0 0 L640 0 L640 480 L0 480 Z" fill="none" stroke="rgba(0,0,0,0.45)" stroke-width="54"/>
+  
+    <ellipse cx="320" cy="340" rx="150" ry="70" fill="rgba(0,0,0,0.35)" filter="url(#blurSoft)"/>
+    <defs>
+      <linearGradient id="glv" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#2c3533"/>
+        <stop offset="55%" stop-color="#141918"/>
+        <stop offset="100%" stop-color="#090c0b"/>
+      </linearGradient>
+    </defs>
+    <!-- Stylized 3-finger billiard glove -->
+    <g transform="translate(155,75)">
+      <!-- Cuff -->
+      <path d="M40 245 Q130 228 215 248 L220 305 Q128 292 38 308 Z" fill="#111615" stroke="#c9a25c" stroke-width="2.5"/>
+      <!-- Palm -->
+      <path d="M42 248 L36 170 Q36 135 72 135 L190 130 Q222 130 224 166 L214 250 Z" fill="url(#glv)" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+      <!-- Thumb -->
+      <path d="M38 192 Q-8 148 16 112 Q32 90 54 114 L76 155 Z" fill="url(#glv)"/>
+      <!-- Index -->
+      <path d="M68 140 L58 28 Q58 10 78 10 Q98 10 100 30 L108 136 Z" fill="url(#glv)"/>
+      <!-- Middle -->
+      <path d="M112 135 L112 14 Q112 -4 134 -4 Q156 -4 156 14 L154 134 Z" fill="url(#glv)"/>
+      <!-- Gold trim stripe -->
+      <path d="M58 265 Q130 250 202 267" stroke="#c9a25c" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <!-- Breathable mesh accent -->
+      <path d="M98 168 L175 168 L170 218 L95 218 Z" fill="#1d6c51" opacity="0.5"/>
+      <text x="132" y="200" text-anchor="middle" fill="#e6c47e" font-family="sans-serif" font-weight="800" font-size="16" letter-spacing="3">PRO</text>
+    </g>
+  
+</svg>
