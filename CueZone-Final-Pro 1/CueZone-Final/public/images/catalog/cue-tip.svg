@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#183329"/>
+      <stop offset="68%" stop-color="#07120e"/>
+      <stop offset="100%" stop-color="#040a08"/>
+    </radialGradient>
+    <radialGradient id="spot" cx="50%" cy="36%" r="48%">
+      <stop offset="0%" stop-color="#c9a25c" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#c9a25c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="surface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#146f50"/>
+      <stop offset="100%" stop-color="#093828"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurSoft"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="320" cy="175" r="240" fill="url(#spot)"/>
+  <!-- Moody lounge bokeh -->
+  <g opacity="0.22" filter="url(#blurSoft)">
+    <circle cx="110" cy="95" r="26" fill="#e5b869"/>
+    <circle cx="530" cy="115" r="34" fill="#d9a653"/>
+    <circle cx="465" cy="70" r="18" fill="#ffe1a3"/>
+  </g>
+  <rect x="0" y="0" width="640" height="480" fill="url(#surface)" opacity="0.92"/>
+       <rect x="0" y="0" width="640" height="480" fill="url(#spot)"/>
+       <path d="M0 0 L640 0 L640 480 L0 480 Z" fill="none" stroke="rgba(0,0,0,0.45)" stroke-width="54"/>
+  
+    <ellipse cx="260" cy="322" rx="70" ry="18" fill="rgba(0,0,0,0.48)" filter="url(#blurSoft)"/>
+    <ellipse cx="395" cy="312" rx="70" ry="18" fill="rgba(0,0,0,0.48)" filter="url(#blurSoft)"/>
+    <!-- Two 8-layer leather billiard tips -->
+    <g transform="translate(195,180)">
+      <path d="M0 40 A65 40 0 0 1 130 40 L130 118 A65 24 0 0 1 0 118 Z" fill="#1b1c1f"/>
+      <g stroke="#3c3f45" stroke-width="2">
+        <path d="M0 54 A65 20 0 0 0 130 54" fill="none"/>
+        <path d="M0 68 A65 20 0 0 0 130 68" fill="none"/>
+        <path d="M0 82 A65 20 0 0 0 130 82" fill="none"/>
+        <path d="M0 96 A65 20 0 0 0 130 96" fill="none"/>
+      </g>
+      <path d="M0 40 A65 40 0 0 1 130 40 A65 22 0 0 1 0 40 Z" fill="#2c2f36"/>
+    </g>
+    <g transform="translate(330,196)">
+      <path d="M0 36 A60 36 0 0 1 120 36 L120 106 A60 22 0 0 1 0 106 Z" fill="#4f3322"/>
+      <g stroke="#784f36" stroke-width="2">
+        <path d="M0 50 A60 18 0 0 0 120 50" fill="none"/>
+        <path d="M0 64 A60 18 0 0 0 120 64" fill="none"/>
+        <path d="M0 78 A60 18 0 0 0 120 78" fill="none"/>
+      </g>
+      <path d="M0 36 A60 36 0 0 1 120 36 A60 20 0 0 1 0 36 Z" fill="#6b442d"/>
+    </g>
+  
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#183329"/>
+      <stop offset="68%" stop-color="#07120e"/>
+      <stop offset="100%" stop-color="#040a08"/>
+    </radialGradient>
+    <radialGradient id="spot" cx="50%" cy="36%" r="48%">
+      <stop offset="0%" stop-color="#c9a25c" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#c9a25c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="surface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#146f50"/>
+      <stop offset="100%" stop-color="#093828"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurSoft"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="320" cy="175" r="240" fill="url(#spot)"/>
+  <!-- Moody lounge bokeh -->
+  <g opacity="0.22" filter="url(#blurSoft)">
+    <circle cx="110" cy="95" r="26" fill="#e5b869"/>
+    <circle cx="530" cy="115" r="34" fill="#d9a653"/>
+    <circle cx="465" cy="70" r="18" fill="#ffe1a3"/>
+  </g>
+  <rect x="0" y="0" width="640" height="480" fill="url(#surface)" opacity="0.92"/>
+       <rect x="0" y="0" width="640" height="480" fill="url(#spot)"/>
+       <path d="M0 0 L640 0 L640 480 L0 480 Z" fill="none" stroke="rgba(0,0,0,0.45)" stroke-width="54"/>
+  
+    <defs>
+      <linearGradient id="ext" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#3e4744"/>
+        <stop offset="50%" stop-color="#171d1b"/>
+        <stop offset="100%" stop-color="#080b0a"/>
+      </linearGradient>
+    </defs>
+    <g transform="rotate(-22 320 240)">
+      <rect x="130" y="216" width="380" height="58" rx="16" fill="rgba(0,0,0,0.45)" filter="url(#blurSoft)"/>
+      <rect x="115" y="206" width="350" height="62" rx="14" fill="url(#ext)" stroke="#5b6661" stroke-width="1.5"/>
+      <rect x="465" y="220" width="42" height="34" rx="4" fill="#c9a25c"/>
+      <rect x="507" y="226" width="22" height="22" rx="2" fill="#8b692c"/>
+      <rect x="145" y="206" width="16" height="62" fill="#c9a25c" opacity="0.85"/>
+      <line x1="175" y1="216" x2="450" y2="216" stroke="#fff" stroke-opacity="0.25" stroke-width="3"/>
+    </g>
+  
+</svg>
