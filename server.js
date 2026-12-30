@@ -15,14 +15,16 @@ function loadEnv() {
 }
 loadEnv();
 
-const PORT = Number(process.env.PORT || 3000);
-const MAX_BODY_BYTES = 1024 * 1024;
 const pool = mysql.createPool({
   host: process.env.DB_HOST || "localhost",
   port: Number(process.env.DB_PORT || 3306),
   user: process.env.DB_USER || "root",
   password: process.env.DB_PASSWORD || "",
   database: process.env.DB_NAME || "cuezone_billiard",
+  ssl: {
+    minVersion: "TLSv1.2",
+    rejectUnauthorized: true,
+  },
   waitForConnections: true,
   connectionLimit: 12,
   decimalNumbers: true,
