@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#183329"/>
+      <stop offset="68%" stop-color="#07120e"/>
+      <stop offset="100%" stop-color="#040a08"/>
+    </radialGradient>
+    <radialGradient id="spot" cx="50%" cy="36%" r="48%">
+      <stop offset="0%" stop-color="#2bd495" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2bd495" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="surface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#146f50"/>
+      <stop offset="100%" stop-color="#093828"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurSoft"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="320" cy="175" r="240" fill="url(#spot)"/>
+  <!-- Moody lounge bokeh -->
+  <g opacity="0.22" filter="url(#blurSoft)">
+    <circle cx="110" cy="95" r="26" fill="#e5b869"/>
+    <circle cx="530" cy="115" r="34" fill="#d9a653"/>
+    <circle cx="465" cy="70" r="18" fill="#ffe1a3"/>
+  </g>
+  <rect x="0" y="0" width="640" height="480" fill="url(#surface)" opacity="0.92"/>
+       <rect x="0" y="0" width="640" height="480" fill="url(#spot)"/>
+       <path d="M0 0 L640 0 L640 480 L0 480 Z" fill="none" stroke="rgba(0,0,0,0.45)" stroke-width="54"/>
+  
+    <ellipse cx="320" cy="375" rx="140" ry="26" fill="rgba(0,0,0,0.45)" filter="url(#blurSoft)"/>
+    <!-- Brass carabiner hook -->
+    <rect x="296" y="72" width="48" height="72" rx="24" fill="none" stroke="#c9a25c" stroke-width="11"/>
+    <circle cx="320" cy="148" r="14" fill="#182621" stroke="#c9a25c" stroke-width="4"/>
+    <!-- Folded microfiber cue towel -->
+    <path d="M235 148 Q320 132 405 148 L430 355 Q365 376 320 360 Q275 378 210 355 Z" fill="#0d261e" stroke="#225e4a" stroke-width="2"/>
+    <path d="M265 150 Q285 260 270 365" stroke="#184737" stroke-width="12" fill="none" opacity="0.6"/>
+    <path d="M350 150 Q368 258 355 362" stroke="#081a14" stroke-width="14" fill="none" opacity="0.7"/>
+    <rect x="242" y="308" width="156" height="16" fill="#c9a25c" opacity="0.88" transform="rotate(-1 320 316)"/>
+  
+</svg>

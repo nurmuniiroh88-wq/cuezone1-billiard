@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masuk | CueZone Billiard & Lounge</title>
+  <script>try{var t=localStorage.getItem('cuezone_theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <meta name="description" content="Sistem manajemen club billiard profesional: booking meja online, timer sesi real-time, F&B, pro shop, dan kasir POS terpadu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="auth-body">
+  <main class="auth-shell">
+    <section class="auth-visual">
+      <img src="/images/hero-billiard.jpg" alt="CueZone Billiard Lounge" class="auth-hero-img">
+      <div class="auth-visual-overlay"></div>
+      <div class="auth-visual-inner">
+        <div class="brand-lockup">
+          <div class="brand-emblem">
+            <svg viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <circle cx="18" cy="18" r="16" fill="#101a16" stroke="#c9a25c" stroke-width="2"/>
+              <circle cx="18" cy="18" r="7.5" fill="#f7f4ec"/>
+              <text x="18" y="21.5" text-anchor="middle" fill="#0d1c17" font-family="Outfit, sans-serif" font-weight="800" font-size="11">8</text>
+              <path d="M10 9.5C12.5 7 15.5 6 18 6" stroke="rgba(255,255,255,0.45)" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <span class="brand-name" id="clubNameBrand">CueZone</span>
+            <span class="brand-sub">BILLIARD &amp; SOCIAL LOUNGE</span>
+          </div>
+        </div>
+
+        <div class="auth-visual-copy">
+          <span class="club-pill"><span class="live-dot"></span> CHAMPIONSHIP CLUB SYSTEM</span>
+          <h1>Presisi di setiap meja, kendali penuh di kasir.</h1>
+          <p>Kelola booking meja online, timer sesi real-time, pesanan makanan ke meja, inventaris perlengkapan, hingga laporan keuangan harian dalam satu platform profesional.</p>
+
+          <div class="auth-features">
+            <div class="auth-feat">
+              <span class="auth-feat-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="7" cy="9" r="1"/><circle cx="17" cy="9" r="1"/><circle cx="7" cy="15" r="1"/><circle cx="17" cy="15" r="1"/><path d="M12 5v14" opacity=".4"/></svg>
+              </span>
+              <div>
+                <b>Live Floor Map &amp; Timer</b>
+                <small>Pantau status meja &amp; estimasi tagihan real-time</small>
+              </div>
+            </div>
+            <div class="auth-feat">
+              <span class="auth-feat-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7z"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M8 12h8M8 16h5"/></svg>
+              </span>
+              <div>
+                <b>Kasir POS &amp; Struk Instan</b>
+                <small>Gabungkan sewa meja, F&amp;B &amp; pro shop sekali bayar</small>
+              </div>
+            </div>
+            <div class="auth-feat">
+              <span class="auth-feat-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19h16"/><path d="M7 15v-4M12 15V8M17 15v-6"/></svg>
+              </span>
+              <div>
+                <b>Analitik &amp; Export Laporan</b>
+                <small>Grafik pendapatan, menu terlaris &amp; export Excel/PDF</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="auth-visual-foot">
+          <span id="clubHours">10:00 - 02:00 WIB</span>
+          <span class="dot-sep">•</span>
+          <span id="clubAddress">Jl. Championship Boulevard No. 8</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="auth-form-pane">
+      <div class="auth-card">
+        <div class="auth-card-head">
+          <p class="eyebrow">SELAMAT DATANG KEMBALI</p>
+          <h2>Masuk ke Akun</h2>
+          <p class="muted">Akses panel Admin, Kasir/Staf, atau Akun Pelanggan Anda.</p>
+        </div>
+
+        <div id="loginAlert" class="alert-box hide" role="alert"></div>
+
+        <form id="loginForm" novalidate>
+          <div class="input-group">
+            <label for="email">Alamat Email</label>
+            <div class="input-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="nama@cuezone.com" required>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="password">Password</label>
+            <div class="input-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+              <input type="password" id="password" name="password" autocomplete="current-password" placeholder="Masukkan password Anda" required>
+              <button type="button" class="pw-toggle" data-target="password" aria-label="Tampilkan password">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-lg btn-block" id="loginBtn" type="submit">
+            <span>Masuk ke CueZone</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+        </form>
+
+        <div class="auth-divider"><span>atau</span></div>
+
+        <div class="auth-foot">
+          Belum punya akun pelanggan?
+          <a href="/register.html">Daftar gratis sekarang</a>
+        </div>
+        <p class="auth-security-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 6v6c0 5 3.5 8.5 8 9 4.5-.5 8-4 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>
+          Koneksi sesi terenkripsi dengan hash scrypt &amp; proteksi HttpOnly cookie.
+        </p>
+      </div>
+    </section>
+  </main>
+  <script src="/auth.js"></script>
+</body>
+</html>

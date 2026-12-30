@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#183329"/>
+      <stop offset="68%" stop-color="#07120e"/>
+      <stop offset="100%" stop-color="#040a08"/>
+    </radialGradient>
+    <radialGradient id="spot" cx="50%" cy="36%" r="48%">
+      <stop offset="0%" stop-color="#d9a15b" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#d9a15b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="surface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a261b"/>
+      <stop offset="100%" stop-color="#241812"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurSoft"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="320" cy="175" r="240" fill="url(#spot)"/>
+  <!-- Moody lounge bokeh -->
+  <g opacity="0.22" filter="url(#blurSoft)">
+    <circle cx="110" cy="95" r="26" fill="#e5b869"/>
+    <circle cx="530" cy="115" r="34" fill="#d9a653"/>
+    <circle cx="465" cy="70" r="18" fill="#ffe1a3"/>
+  </g>
+  <rect x="0" y="330" width="640" height="150" fill="url(#surface)"/>
+       <line x1="0" y1="330" x2="640" y2="330" stroke="rgba(255,222,165,0.16)" stroke-width="1.5"/>
+  
+    <ellipse cx="320" cy="390" rx="108" ry="18" fill="url(#shadow)"/>
+    <defs>
+      <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#fff" stop-opacity="0.32"/>
+        <stop offset="18%" stop-color="#fff" stop-opacity="0.06"/>
+        <stop offset="82%" stop-color="#fff" stop-opacity="0.04"/>
+        <stop offset="100%" stop-color="#fff" stop-opacity="0.26"/>
+      </linearGradient>
+      <linearGradient id="aren" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#3c2214"/>
+        <stop offset="32%" stop-color="#5d361d"/>
+        <stop offset="38%" stop-color="#e9dbc8"/>
+        <stop offset="76%" stop-color="#d8b991"/>
+        <stop offset="100%" stop-color="#6b3413"/>
+      </linearGradient>
+    </defs>
+    <!-- Glass body -->
+    <path d="M242 135 L398 135 L380 385 Q378 394 366 394 L274 394 Q262 394 260 385 Z" fill="url(#aren)" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+    <!-- Palm sugar swirls -->
+    <path d="M262 330 Q300 355 335 320 T383 340 L380 385 Q378 394 366 394 L274 394 Q262 394 260 385 Z" fill="#5e2a0c" opacity="0.65"/>
+    <!-- Ice cubes -->
+    <rect x="266" y="160" width="46" height="44" rx="8" transform="rotate(-12 289 182)" fill="#fff" fill-opacity="0.34" stroke="rgba(255,255,255,0.4)"/>
+    <rect x="322" y="175" width="44" height="42" rx="8" transform="rotate(14 344 196)" fill="#fff" fill-opacity="0.30" stroke="rgba(255,255,255,0.35)"/>
+    <rect x="290" y="218" width="48" height="44" rx="8" transform="rotate(7 314 240)" fill="#fff" fill-opacity="0.22" stroke="rgba(255,255,255,0.26)"/>
+    <!-- Espresso top crema -->
+    <ellipse cx="320" cy="144" rx="75" ry="12" fill="#8d552f" opacity="0.72"/>
+    <!-- Straw -->
+    <rect x="348" y="68" width="9" height="175" rx="4" transform="rotate(10 352 155)" fill="#181d1b" stroke="rgba(201,162,92,0.5)" stroke-width="1"/>
+    <!-- Glass shine -->
+    <path d="M242 135 L398 135 L380 385 Q378 394 366 394 L274 394 Q262 394 260 385 Z" fill="url(#glass)"/>
+    <line x1="264" y1="158" x2="277" y2="365" stroke="#fff" stroke-opacity="0.45" stroke-width="5" stroke-linecap="round"/>
+    <!-- Coaster -->
+    <ellipse cx="320" cy="396" rx="102" ry="12" fill="#171e1b" stroke="#c9a25c" stroke-opacity="0.45" stroke-width="1.5"/>
+  
+</svg>
