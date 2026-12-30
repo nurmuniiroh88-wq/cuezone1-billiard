@@ -954,9 +954,14 @@ async function api(req, res, url) {
       clearLoginFail(rlKey);
       const token = crypto.randomBytes(32).toString("hex");
       const days = Math.max(1, Number(process.env.SESSION_DAYS || 7));
+      const sessionId = (
+        BigInt(Date.now()) * 1000000n +
+        BigInt(crypto.randomInt(0, 1000000))
+      ).toString();
+
       await pool.query(
-        "INSERT INTO auth_sessions(user_id,session_token_hash,expires_at) VALUES(?,?,DATE_ADD(NOW(),INTERVAL ? DAY))",
-        [rows[0].id, hashToken(token), days],
+        "INSERT INTO auth_sessions(id,user_id,session_token_hash,expires_at) VALUES(?,?,?,DATE_ADD(NOW(),INTERVAL ? DAY))",
+        [sessionId, rows[0].id, hashToken(token), days],
       );
       const secureFlag = process.env.COOKIE_SECURE === "1" ? "; Secure" : "";
       res.setHeader(
