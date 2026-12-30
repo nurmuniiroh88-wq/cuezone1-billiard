@@ -15,6 +15,9 @@ function loadEnv() {
 }
 loadEnv();
 
+const PORT = Number(process.env.PORT || 3000);
+const MAX_BODY_BYTES = 1024 * 1024;
+
 const pool = mysql.createPool({
   host: process.env.DB_HOST || "localhost",
   port: Number(process.env.DB_PORT || 3306),
